@@ -16,20 +16,19 @@ Managing voluntary turnover and workforce retention is a critical operational pr
 ## Dashboard Previews
 
 ### 1. Navigation Hub
-![HR Attrition Dashboard](images/hr_attrition_dashboard.png)
+![HR Attrition Dashboard](Hr_AttritionDashboard.png)
 
 ### 2. Workforce Demographics
-![Workforce Demographics](images/workforce_demographics.png)
+![Workforce Demographics](Demographics.png)
 
 ### 3. Turnover Analysis I: Department & Role Vulnerability
-![Turnover Analysis 1](images/turnover_analysis_1.png)
+![Turnover Analysis 1](Turnover_Analysis1.png)
 
 ### 4. Turnover Analysis II: Compensation & Career Levels
-![Turnover Analysis 2](images/turnover_analysis_2.png)
+![Turnover Analysis 2](Turnover_Analysis2.png)
 
 ### 5. Employee Wellness & Workplace Sentiment
-![Employee Wellness](images/employee_wellness.png)
-
+![Employee Wellness](Employee%20Wellness.png)
 ---
 
 ## Project Objectives
